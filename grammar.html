@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English grammar units</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400..800&family=Red+Hat+Text:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#34215f;--uz:#0a7470;--line:#ddd2f7;--hot:#c21d56;--v:#5f3dc4;--deep:#41249b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f5f1ff;color:var(--ink);font:16px/1.4 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;line-height:1.1;margin:0;letter-spacing:-.015em}p{margin:0}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.w{max-width:1280px;margin:auto;padding-inline:max(2.4vw,14px)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+/* header: the lesson to continue, and the whole book as a map */
+header{background:var(--deep);color:#fff}header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px clamp(20px,5vw,70px);align-items:center;padding-block:clamp(18px,2.6vw,34px)}
+h1{font-size:clamp(27px,2.9vw,39px)}
+.cont{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;width:100%;max-width:560px;margin-top:16px;border:0;border-radius:14px;background:#fff;color:var(--ink);padding:10px 14px 10px 10px;text-align:start}
+.cont:hover{background:#f3edff}.cont:focus-visible{outline-color:#fff}
+.cont b{display:grid;place-items:center;width:56px;height:56px;border-radius:10px;background:var(--hot);color:#fff;font-size:24px;font-weight:800}.cont span{line-height:1.25}.cont strong{display:block;font-weight:800;font-size:17px}.cont svg{width:26px;height:26px;color:var(--v)}
+.map{display:flex;flex-wrap:wrap;gap:7px 12px}.map div{display:flex;flex-wrap:wrap;gap:3px;max-width:100%}
+.map i{display:block;width:clamp(13px,1.55vw,19px);aspect-ratio:1;border-radius:4px;background:#ffffff2b}.map i.o{background:#b9a2ff;cursor:pointer}.map i.p{background:linear-gradient(0deg,#5fe0cf var(--f),#b9a2ff var(--f))}.map i.o:hover{outline:2px solid #fff}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin-top:11px}.key span{display:flex;align-items:center;gap:7px}.key i{width:13px;height:13px;border-radius:3px}
+/* search */
+.find{position:sticky;top:0;z-index:4;background:#f5f1ff;box-shadow:0 1.5px 0 var(--line)}.find .w{display:flex;gap:8px;padding-block:9px}
+.find input{flex:1;height:42px;border:1.5px solid #bca8f0;border-radius:10px;padding:0 13px;font-size:16px;background:#fff}
+.find button{min-height:42px;border:1.5px solid var(--v);border-radius:10px;padding:5px 14px;font-weight:700;background:#fff;white-space:nowrap}.find button[aria-pressed=true]{background:var(--v);color:#fff}
+/* sections: two columns of panels, one colour for each */
+#list{columns:2;column-gap:14px;padding-block:14px 8px}@media(max-width:900px){#list{columns:1}}
+details{--c:#5f3dc4;--t:#efe8ff;break-inside:avoid;background:#fff;border-radius:14px;margin-bottom:12px;overflow:hidden}
+details.c1{--c:#0a7470;--t:#e0f4f1}details.c2{--c:#c21d56;--t:#ffe8ef}details.c3{--c:#1a62ab;--t:#e3effc}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto 14px;gap:0 12px;align-items:center;padding:10px 16px;min-height:58px}summary::-webkit-details-marker{display:none}
+details[open]>summary{background:var(--c);color:#fff}summary h2{font-size:18px;color:var(--c)}details[open] h2{color:#fff}summary .uz{display:block;font-size:14px;font-weight:600;margin-top:2px;opacity:.95}
+summary .n{font-size:14px;font-weight:700;white-space:nowrap}summary::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg;translate:0 -3px}details[open]>summary::after{rotate:225deg;translate:0 3px}
+ul{list-style:none;margin:0;padding:5px 8px 8px}
+li{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:11px;min-height:52px;padding:5px 8px 5px 5px;border-radius:10px;color:#6d5f92}li+li{margin-top:2px}
+.no{display:grid;place-items:center;width:42px;height:42px;border-radius:9px;font-weight:800;font-size:17px;background:#f1edf9}
+li.on{color:var(--ink)}li.on .no{background:var(--t);color:var(--c)}li.on:hover{background:var(--t)}li.on:hover .no{background:var(--c);color:#fff}
+li strong{font-weight:600;line-height:1.25}li button.t{border:0;padding:0;background:none;font-weight:700;line-height:1.25;text-align:start}li button.t::after{content:"";position:absolute;inset:0;border-radius:10px}li button.t:focus-visible{outline:none}li button.t:focus-visible::after{outline:3px solid var(--hot);outline-offset:-1px}
+.ft{font-size:14px;font-weight:700;text-align:end}.ft svg{display:block;margin-inline-end:7px;opacity:.55}
+.ft b{font-weight:800;font-size:16px;color:var(--c);font-variant-numeric:tabular-nums}
+.tri{display:grid;gap:2px;width:64px;margin-top:3px}.tri i{display:block;height:4px;border-radius:2px;overflow:hidden;background:var(--b)}.tri u{display:block;height:100%;background:var(--k)}
+.tri .l{--k:#5f3dc4;--b:#e4dafd}.tri .c{--k:#0a7470;--b:#cfece8}.tri .t{--k:#c21d56;--b:#fbd9e4}
+.cont .pl{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15px}
+/* totals over all open units */
+#stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px clamp(12px,2vw,26px);margin-bottom:18px}#stat div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:5px 8px}#stat div span{font-weight:700}#stat div b{font-size:clamp(20px,2vw,27px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+#stat div i{grid-column:1/-1;height:9px;border-radius:5px;overflow:hidden;background:#ffffff2b}#stat div u{display:block;height:100%;border-radius:5px;background:var(--k)}#stat .l{--k:#b9a2ff}#stat .c{--k:#5fe0cf}#stat .t{--k:#ff9dba}
+#stat p{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:3px 22px;font-size:15px}#stat p b{font-weight:800}
+#msg{position:fixed;z-index:9;left:50%;bottom:74px;translate:-50% 0;width:max-content;max-width:90vw;background:#4a2ba8;color:#fff;font-weight:700;padding:11px 18px;border-radius:10px}#msg:empty{display:none}
+#view{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff}#view[hidden]{display:none}
+footer{font-size:14px;padding-block:8px 24px}
+/* compact header */
+header .w{padding-block:14px;gap:12px clamp(20px,4vw,56px)}h1{font-size:clamp(22px,2vw,28px)}
+.cont{margin-top:9px;padding:7px 12px 7px 7px;border-radius:11px}.cont b{width:44px;height:44px;border-radius:8px;font-size:20px}.cont strong{font-size:16px}.cont span,.cont .pl{font-size:14px}
+#stat{margin:0;gap:8px clamp(12px,2vw,26px)}#stat div{grid-template-columns:minmax(0,1fr) auto}#stat div span{font-size:15px}#stat div b{font-size:19px}#stat div i{height:6px}#stat p{font-size:14px;gap:1px 18px}.map,.key{display:none}
+summary{min-height:50px;padding-block:7px}li{min-height:46px;padding-block:3px}.no{width:38px;height:38px}li{grid-template-columns:38px minmax(0,1fr) auto}
+@media(max-width:760px){header .w{grid-template-columns:minmax(0,1fr)}.map{gap:6px 10px}.map i{width:14px}.find button{padding:5px 10px;font-size:15px}}
+/* clear glass over a soft field of light */
+:root{--ink:#30225a;--uz:#075f5b;--hot:#b3174c;--v:#5a3ac0;--g:#ffffff73;--g2:#ffffffa8;--edge:#ffffffd9;--sh:0 10px 34px #4c35981a}
+html{background:#eceffc}body{background:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(58vmax 46vmax at -6% -8%,#c3b1ff 0,#c3b1ff00 72%),radial-gradient(52vmax 44vmax at 106% 12%,#a9ebe4 0,#a9ebe400 70%),radial-gradient(54vmax 46vmax at 96% 108%,#ffc5d8 0,#ffc5d800 70%),radial-gradient(56vmax 50vmax at 2% 106%,#b4d5ff 0,#b4d5ff00 72%),#eef0fc}
+h1,h2,.cont b,.no,.ft b,#stat div b{font-family:"Red Hat Display",system-ui,sans-serif}h1{font-weight:600}h2{font-weight:600}strong{font-weight:700}
+header{background:none;color:var(--ink)}
+.cont{background:var(--g);border:1px solid var(--edge);border-radius:18px;box-shadow:var(--sh),inset 0 1px 0 #fff}.cont:hover{background:var(--g2)}.cont:focus-visible{outline-color:var(--hot)}.cont b{background:#b3174c1a;color:#a01546;border-radius:12px;font-weight:600}.cont strong{font-weight:600}
+#stat div b{font-weight:400;font-size:26px;letter-spacing:-.03em}#stat div span{font-weight:600}#stat div i{height:4px;background:#5a3ac01f}#stat p b{font-weight:700}#stat .l{--k:#5a3ac0}#stat .c{--k:#07766f}#stat .t{--k:#b3174c}
+#stat .l b{color:#5a3ac0}#stat .c b{color:#055049}#stat .t b{color:#b3174c}
+.find{background:none;box-shadow:none}.find::before{content:"";position:absolute;inset:0;z-index:-1;background:#f6f5ff94;-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);border-block:1px solid var(--edge)}
+.find input,.find button{background:var(--g2);border:1px solid #5a3ac038;border-radius:999px;font-weight:500}.find input{padding-inline:18px}.find input::placeholder{color:#5d4f88}.find button{font-weight:600}.find button[aria-pressed=true]{background:#5a3ac0e6}
+details,details.c1,details.c2,details.c3{background:var(--g);border:1px solid var(--edge);border-radius:20px;box-shadow:var(--sh),inset 0 1px 0 #fff}
+details{--c:#5a3ac0;--t:#5a3ac014;--w:#cdbdff80}details.c1{--c:#055049;--t:#07766f17;--w:#a5e8e080}details.c2{--c:#b3174c;--t:#b3174c12;--w:#ffc0d480}details.c3{--c:#144a86;--t:#1a62ab17;--w:#b4d5ff99}
+summary{padding-inline:18px}details[open]>summary{background:linear-gradient(120deg,var(--w),#fff0 70%);color:var(--ink)}details[open] h2{color:var(--c)}summary h2{font-size:19px}summary .uz{font-weight:500}summary .n{font-weight:600}
+.no{background:#5a3ac00d;font-weight:600;border-radius:11px}li.on .no{background:var(--t)}li.on:hover{background:var(--g2)}li{border-radius:13px;color:#483a70}li.on{color:var(--ink)}li strong{font-weight:500}li button.t{font-weight:600}
+.ft b{font-weight:600}.tri i{height:3px}.tri .l{--k:#5a3ac0;--b:#5a3ac024}.tri .c{--k:#07766f;--b:#07766f26}.tri .t{--k:#b3174c;--b:#b3174c22}
+#msg{background:#4a2babe6;border-radius:999px;font-weight:600}
+@media(prefers-reduced-transparency:reduce){:root{--g:#fff;--g2:#fff}}
+/* v3.1: every unit is its own piece of glass */
+body::before{inset:-1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23ddd2ff'/%3E%3Cstop offset='.82' stop-color='%23bfabff'/%3E%3Cstop offset='1' stop-color='%23d3c6ff'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") calc(50% - 41vw) 74%/max(24vw,230px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23d2f7f2'/%3E%3Cstop offset='.82' stop-color='%2393e3da'/%3E%3Cstop offset='1' stop-color='%23b9f1ea'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") calc(50% + 40vw) 17%/max(19vw,180px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23ffe0ea'/%3E%3Cstop offset='.82' stop-color='%23ffb1ca'/%3E%3Cstop offset='1' stop-color='%23ffcfde'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") calc(50% + 31vw) 96%/max(21vw,210px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23dcebff'/%3E%3Cstop offset='.82' stop-color='%23a3caff'/%3E%3Cstop offset='1' stop-color='%23c6dfff'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") calc(50% - 7vw) 34%/max(11vw,110px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23ffe0ea'/%3E%3Cstop offset='.82' stop-color='%23ffb1ca'/%3E%3Cstop offset='1' stop-color='%23ffcfde'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") calc(50% - 19vw) 93%/max(7vw,74px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23ddd2ff'/%3E%3Cstop offset='.82' stop-color='%23bfabff'/%3E%3Cstop offset='1' stop-color='%23d3c6ff'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") calc(50% + 13vw) 63%/max(8vw,84px) no-repeat,radial-gradient(60vmax 50vmax at 0 0,#cbbcff,#cbbcff00 72%),radial-gradient(56vmax 48vmax at 100% 10%,#aeeee7,#aeeee700 70%),radial-gradient(56vmax 48vmax at 96% 104%,#ffc9db,#ffc9db00 70%),radial-gradient(56vmax 50vmax at 2% 104%,#b9d8ff,#b9d8ff00 72%),#edeffc}
+.cont,summary,li{background:linear-gradient(135deg,#ffffffb8,#ffffff52 46%,#ffffff7d);border:1px solid #fffffff0;box-shadow:0 8px 24px #4c359824,0 1px 3px #4c35981a,inset 0 1px 0 #fff,inset 0 -8px 16px -8px #ffffffb3;-webkit-backdrop-filter:blur(13px) saturate(1.7);backdrop-filter:blur(13px) saturate(1.7)}
+details,details.c1,details.c2,details.c3{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible;margin-bottom:16px}
+summary,details[open]>summary{border-radius:18px;background:linear-gradient(120deg,var(--w),#ffffff52 62%,#ffffff80)}summary:hover{border-color:var(--c)}
+ul{padding:9px 0 0;display:grid;gap:8px}li+li{margin:0}li{padding:6px 14px 6px 8px;min-height:54px;border-radius:16px}li.on:hover{background:linear-gradient(135deg,#ffffffe6,#ffffff9e);border-color:var(--c)}
+li.off{background:#ffffff40;box-shadow:inset 0 1px 0 #ffffffb3;border-color:#ffffff8c}.no{box-shadow:inset 0 1px 0 #ffffffcc}
+.find::before{background:linear-gradient(#ffffff9e,#ffffff66)}
+/* end3.1 *//* v3.2: colour only in the top band, the list on white */
+html{background:#fff}body::before{display:none}header{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23ddd2ff'/%3E%3Cstop offset='.82' stop-color='%23bfabff'/%3E%3Cstop offset='1' stop-color='%23d3c6ff'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") -3vw 115%/min(210px,30vw) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23d2f7f2'/%3E%3Cstop offset='.82' stop-color='%2393e3da'/%3E%3Cstop offset='1' stop-color='%23b9f1ea'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") calc(100% + 3vw) 12%/min(220px,32vw) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23ffe0ea'/%3E%3Cstop offset='.82' stop-color='%23ffb1ca'/%3E%3Cstop offset='1' stop-color='%23ffcfde'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") 71% calc(100% + 94px)/min(157px,20vw) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.5' cy='.5' r='.5' fx='.3' fy='.24'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='.38' stop-color='%23dcebff'/%3E%3Cstop offset='.82' stop-color='%23a3caff'/%3E%3Cstop offset='1' stop-color='%23c6dfff'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='49.5' fill='url%28%23g%29'/%3E%3C/svg%3E") 42% -40px/min(115px,18vw) no-repeat,linear-gradient(100deg,#d3c6ff,#dfe6ff 40%,#c4f1ec 74%,#ffd3e1)}
+.cont{background:linear-gradient(135deg,#ffffffd9,#ffffff8c)}#stat div i{background:#5a3ac033}
+.find::before{background:#fff;border-block:0;border-bottom:1px solid #5a3ac029;-webkit-backdrop-filter:none;backdrop-filter:none}.find button[aria-pressed=false]{background:#fff}
+summary,li{-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid #5a3ac026;box-shadow:0 3px 12px #4c359812;background:#fff}
+summary,details[open]>summary{background:linear-gradient(120deg,var(--w),#fff 78%)}li.on:hover{background:var(--t)}li.off{background:#faf9fe;box-shadow:none;border-color:#5a3ac01a}
+/* about the course, then the progress */
+header .w{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start;gap:14px clamp(20px,3.5vw,48px);padding-block:18px 16px}
+.ab p{font-size:15.5px;line-height:1.45;max-width:62ch}.ab h1+p{font-size:17px;margin-top:5px}.ab h2{font-size:17px;font-weight:700;margin:11px 0 2px}
+.pt{margin:0;border-radius:20px;border:1px solid #fff;background:linear-gradient(135deg,#ffffffd9,#ffffff94);box-shadow:0 8px 24px #4c35981f;padding:3px 18px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.pt>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:0 14px;padding:11px 0}.pt>div+div{border-top:1px solid #5a3ac026}.pt dt{font:600 20px/1.2 "Red Hat Display",system-ui,sans-serif}.pt dd{margin:0;font-size:15px;line-height:1.42}.pt dd b{display:block}
+.pt .l dt{color:#5a3ac0}.pt .c dt{color:#055049}.pt .t dt{color:#a01546}
+.pg{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:center;border-top:1px solid #5a3ac02e;padding-top:11px}#stat div b{font-size:22px}
+.cont{display:flex;align-items:center;gap:8px;width:auto;margin:0;padding:8px 18px;min-height:44px;border-radius:999px;background:#5a3ac0;border-color:#ffffff80;color:#fff;font-weight:600;white-space:nowrap}.cont:hover{background:#4a2bab}.cont svg{width:20px;height:20px;color:inherit}
+@media(max-width:760px){header .w{grid-template-columns:minmax(0,1fr);gap:12px}.pt{padding:2px 14px}.pt>div{grid-template-columns:minmax(0,1fr)}.pg{grid-template-columns:minmax(0,1fr)}.cont{justify-self:start}}
+#mix{padding-top:14px}#mix li{display:grid;list-style:none;border-color:#b3174c40;background:linear-gradient(120deg,#ffc0d480,#fff 78%);min-height:58px}#mix li:hover{background:linear-gradient(120deg,#ffc0d4b3,#fff 90%)}#mix .no{width:auto;padding:0 11px;background:#fff;color:#a01546}#mix li{grid-template-columns:auto minmax(0,1fr) auto}#mix .uz{display:block;font-size:14px}#mix .ft b{color:#a01546}
+/* end3.2 */</style></head><body>
+<div id="top"><header><div class="w"><div class="ab"><h1>Advanced English grammar</h1>
+<p>Attestatsiyaga tayyorlanayotgan ingliz tili oʻqituvchilari uchun grammatika kursi.</p>
+<h2>Nega shu kitob?</h2>
+<p>Kurs Hewings, <em>Advanced Grammar in Use</em> (4‑nashr) kitobiga asoslangan. Bu kitob attestatsiya spetsifikatsiyasidagi adabiyotlar roʻyxatida bor (kuz 2026). Imtihondagi 50 savolning 7 tasi grammatikadan. Kitob oʻxshash shakllarning farqini va istisnolarni ham tushuntiradi.</p>
+<h2>Kurs tuzilishi</h2><p id="cnt"></p></div>
+<dl class="pt"><div class="l"><dt>Learning</dt><dd><b>Maqsad: qoidani tushunish va eslab qolish.</b> Qoida, eslab qolish uchun oʻxshatish, misollar va soʻz mashqlari. Hammasi ikki tilda.</dd></div>
+<div class="c"><dt>Practice</dt><dd><b>Maqsad: qoidani gapda qoʻllash.</b> Yangi gaplar bilan mashqlar. Maslahat olish va javobni tekshirish mumkin.</dd></div>
+<div class="t"><dt>Test</dt><dd><b>Maqsad: imtihonga tayyorlikni tekshirish.</b> Testlar attestatsiya formatida: savol ingliz tilida, toʻrt variant, bitta toʻgʻri javob. Javobdan keyin ikki tilli izoh chiqadi.</dd></div></dl>
+<div class="pg"><div id="stat"></div><button id="go" class="cont"></button></div></div></header>
+<div class="find"><div class="w"><input id="q" type="search" placeholder="Unit qidirish / Search" aria-label="Search units"><button id="only" aria-pressed="false">Faqat ochiqlari</button></div></div>
+<main class="w"><div id="mix"></div><div id="list"></div><p id="none" hidden>Bunday unit topilmadi. / No unit found.</p></main>
+<footer class="w"><p><strong>MK Academy</strong> · Maftuna Karimova · <a href="https://t.me/mkacademyuz">t.me/mkacademyuz</a></p><p>Based on Hewings, M. (2023). <em>Advanced Grammar in Use</em> (4th ed.). Cambridge University Press.</p></footer></div>
+<div id="msg" role="status"></div>
+<iframe id="view" name="mkunit" title="Unit lesson" hidden></iframe>
+<script>{
+const TOC=[
+[
+"Tenses",
+"Zamonlar",
+1,
+[
+"Present continuous and present simple: state verbs and performatives",
+"Using present continuous and present simple",
+"Past simple and present perfect",
+"Past continuous and past simple",
+"Past perfect and past simple",
+"Present perfect continuous and present perfect",
+"Past perfect continuous, past perfect and past continuous",
+"Present and past time: review"
+]
+],
+[
+"The future",
+"Kelasi zamon",
+9,
+[
+"Will and be going to",
+"Present simple and present continuous for the future",
+"Future continuous, future perfect and future perfect continuous",
+"Be to + infinitive; be about to + infinitive",
+"Other ways of talking about the future",
+"The future seen from the past"
+]
+],
+[
+"Modals and semi-modals",
+"Modal va yarim modal feʼllar",
+15,
+[
+"Can, could, be able to and be allowed to",
+"Will, would and used to",
+"May and might",
+"Must and have (got) to",
+"Need(n’t), don’t need to and don’t have to",
+"Should, ought to and had better"
+]
+],
+[
+"Linking verbs, passives, questions",
+"Bogʻlovchi feʼllar, majhul nisbat, savollar",
+21,
+[
+"Linking verbs: be, appear, seem; become, get, etc.",
+"Using passives",
+"Forming passive sentences: objects, complements and multi-word verbs",
+"Forming passive sentences: verb + -ing or to-infinitive",
+"Reporting with passives; It is said that …",
+"Wh-questions with who, whom, which, how and whose",
+"Negative questions; echo questions; questions with that-clauses"
+]
+],
+[
+"Verb complementation: what follows verbs",
+"Feʼldan keyin nima keladi",
+28,
+[
+"Verbs, objects and complements",
+"Verb + two objects",
+"Verb + -ing forms and infinitives 1",
+"Verb + -ing forms and infinitives 2"
+]
+],
+[
+"Reporting",
+"Oʻzlashtirma gap",
+32,
+[
+"Reporting people’s words and thoughts",
+"Reporting statements: that-clauses",
+"Verb + wh-clause",
+"Tense choice in reporting",
+"Reporting offers, suggestions, orders, intentions, etc.",
+"Modal verbs in reporting",
+"Reporting what people say using nouns and adjectives",
+"Should in that-clauses; the present subjunctive"
+]
+],
+[
+"Nouns",
+"Otlar",
+40,
+[
+"Agreement between subject and verb 1",
+"Agreement between subject and verb 2",
+"Agreement between subject and verb 3",
+"Compound nouns and noun phrases"
+]
+],
+[
+"Articles, determiners and quantifiers",
+"Artikllar, aniqlovchilar va miqdor soʻzlari",
+44,
+[
+"A / an and one",
+"A / an, the and zero article 1",
+"A / an, the and zero article 2",
+"A / an, the and zero article 3",
+"Some and any",
+"No, none (of) and not any",
+"Much (of), many (of), a lot of, lots (of), etc.",
+"All (of), whole, every, each",
+"Few, little, less, fewer"
+]
+],
+[
+"Relative clauses and other types of clause",
+"Aniqlovchi ergash gaplar va boshqa gap turlari",
+53,
+[
+"Relative pronouns",
+"Other relative words: whose, when, whereby, etc.",
+"Prepositions in relative clauses",
+"Other ways of adding information to noun phrases 1: additional noun phrases, etc.",
+"Other ways of adding information to noun phrases 2: prepositional phrases, etc.",
+"Participle clauses with adverbial meaning 1",
+"Participle clauses with adverbial meaning 2"
+]
+],
+[
+"Pronouns, substitution and leaving out words",
+"Olmoshlar, almashtirish va soʻzni tushirib qoldirish",
+60,
+[
+"Reflexive pronouns: herself, himself, themselves, etc.",
+"One and ones",
+"So and not as substitutes for clauses, etc.",
+"Do so; such",
+"More on ellipsis after auxiliary verbs",
+"Ellipsis of to-infinitives"
+]
+],
+[
+"Adjectives and adverbs",
+"Sifat va ravishlar",
+66,
+[
+"Position of adjectives",
+"Gradable and non-gradable adjectives: using adjectives with adverbs",
+"Gradable and non-gradable adjectives: differences in meaning",
+"Participle adjectives and compound adjectives",
+"Adjectives + to-infinitive, -ing, that-clause, wh-clause",
+"Adjectives and adverbs",
+"Adjectives and adverbs: comparative and superlative forms",
+"Comparative phrases and clauses",
+"Position of adverbs: end position",
+"Position of adverbs: front and mid position",
+"Adverbs of place, direction, indefinite frequency, and time",
+"Degree adverbs and focus adverbs",
+"Comment adverbs and viewpoint adverbs"
+]
+],
+[
+"Adverbial clauses and conjunctions",
+"Hol ergash gaplar va bogʻlovchilar",
+79,
+[
+"Adverbial clauses of time",
+"Giving reasons: as, because, etc.; for and with",
+"Purposes and results: in order to, so as to, etc.",
+"Contrasts: although and though; even though / if; while, whilst and whereas",
+"If: real and unreal conditionals",
+"If: other conditional patterns with if",
+"If I were you …; imagine he were to win",
+"If … not and unless; if and whether; etc.",
+"Connecting ideas in a sentence and between sentences"
+]
+],
+[
+"Prepositions",
+"Predloglar",
+88,
+[
+"Prepositions of position and movement",
+"Between and among",
+"Prepositions of time",
+"Talking about exceptions",
+"Prepositions after verbs",
+"Prepositions after nouns",
+"Multi-word verbs: word order"
+]
+],
+[
+"Organising information",
+"Axborotni gapda joylashtirish",
+95,
+[
+"There is, there was, etc.",
+"It as subject (introductory It)",
+"It as object (referring forward): It is / was no versus There is / was no …",
+"Focusing: it-clauses and what-clauses",
+"Inversion 1",
+"Inversion 2"
+]
+],
+[
+"Grammar in academic contexts",
+"Ilmiy matnda grammatika",
+101,
+[
+"Complex noun phrases and complex prepositions",
+"Expressing and reporting opinions: it-clauses",
+"Linking ideas in academic writing and speech",
+"Referring to other work and sections in academic writing and speaking",
+"Academic discussion: lead-in phrases"
+]
+]
+]; /* [section, Uzbek name, first unit, [titles]] */
+const Q={"1":35}; /* number of test questions in each open unit */
+const READY=[1];
+const $=i=>document.getElementById(i);
+const get=n=>{try{return JSON.parse(localStorage.getItem((n==='m1'?'mk-hw-':'mk-hw-u')+n))||{}}catch(e){return {}}};
+const done=n=>Math.min(Q[n],Object.keys(get(n).q||{}).length);const pct=x=>x>=1?100:x>0?Math.min(99,Math.max(1,Math.round(x*100))):0;
+/* progress saved by the unit page; older saves hold only the test answers */
+const prog=n=>{const s=get(n),p=s.pr||{},q=done(n),t=q/Q[n],l=p.l||0,c=p.p||0;return {l,c,t,q,r:Math.min(q,p.r||0),known:!!s.pr,a:(l+c+t)/3}};
+const bars=p=>`<span class="tri" role="img" aria-label="Learning ${pct(p.l)}%, Practice ${pct(p.c)}%, Test ${pct(p.t)}%">${[['l','Learning'],['c','Practice'],['t','Test']].map(([k,n])=>`<i class="${k}" title="${n}: ${pct(p[k])}%"><u style="width:${pct(p[k])}%"></u></i>`).join('')}</span>`;let only=false;
+const lock='<svg width="16" height="18" viewBox="0 0 16 18" role="img" aria-label="Locked / Qulflangan"><path d="M4 8V5.500a4 4 0 0 1 8 0V8" fill="none" stroke="currentColor" stroke-width="2.200"/><rect x="1" y="8" width="14" height="9" rx="2.500" fill="currentColor"/></svg>';
+const shut={};/* sections the reader opened or closed */
+const nb=t=>t.replace(/(^|\s)-ing/g,'$1\u2011ing');
+const draw=()=>{const f=$('q').value.trim().toLowerCase(),num=/^\d+$/.test(f);
+ const h=TOC.map(([a,z,st,ts])=>{const it=ts.map((t,i)=>[st+i,t]).filter(([n,t])=>(!only||READY.includes(n))&&(!f||(num?String(n)===f:(t+' '+a+' '+z).toLowerCase().includes(f))));
+  if(!it.length)return '';const op=it.filter(([n])=>READY.includes(n)).length;
+  const c=TOC.findIndex(x=>x[2]===st)%4;
+  return `<details class="c${c}" data-s="${st}" ${f||only||(st in shut?!shut[st]:op)?'open':''}><summary><div><h2>${a}</h2><span class="uz">${z}</span></div><span class="n">${it.length} unit</span></summary><ul>${it.map(([n,t])=>{if(!READY.includes(n))return `<li class="off"><span class="no">${n}</span><strong>${nb(t)}</strong><span class="ft">${lock}</span></li>`;const p=prog(n);
+   return `<li class="on"><span class="no">${n}</span><button class="t" data-n="${n}">${nb(t)}</button><span class="ft"><b>${pct(p.a)}%</b>${bars(p)}</span></li>`}).join('')}</ul></details>`}).join('');
+  $('list').innerHTML=h;$('none').hidden=!!h;
+ const all=TOC.reduce((s,x)=>s+x[3].length,0);$('cnt').innerHTML=`<b>${TOC.length} boʻlim, ${all} unit.</b> Har bir unit uch qismdan iborat: Learning, Practice va Test.`;
+ let last=0;try{last=+localStorage.getItem('mk-hw-last')||0}catch(e){}
+ const G=READY.map(prog),nx=READY.includes(last)&&prog(last).a<1?last:READY.find(n=>prog(n).a<1)||READY[0],tt=TOC.flatMap(x=>x[3])[nx-1],pn=prog(nx);
+ const sum=k=>G.reduce((s,p)=>s+p[k],0),aq=G.reduce((s,p)=>s+(p.known?p.q:0),0),ar=sum('r'),tq=READY.reduce((s,n)=>s+Q[n],0);
+ $('stat').innerHTML=[['l','Learning'],['c','Practice'],['t','Test']].map(([k,n])=>`<div class="${k}"><span>${n}</span><b>${pct(sum(k)/READY.length)}%</b><i><u style="width:${pct(sum(k)/READY.length)}%"></u></i></div>`).join('')+`<p><span>Boshlangan unit: <b>${G.filter(p=>p.a>0).length}</b></span><span>Tugagan unit: <b>${G.filter(p=>p.a>=1).length}</b></span><span>Ishlangan savol: <b>${sum('q')}</b></span>${aq?`<span>Toʻgʻri javob: <b>${Math.round(ar/aq*100)}%</b></span>`:''}</p>`;$('go').dataset.n=nx;const x=get('m1'),xd=Object.keys(x.q||{}).length;$('mix').innerHTML=1?'':`<li class="on"><span class="no">1–10</span><div><button class="t" data-n="m1">Mixed test: Units 1–10</button><span class="uz">Aralash test: 20 ta savol, mavzular aralash</span></div><span class="ft">${x.n?`Eng yaxshi: <b>${x.best} / 20</b>`:xd?`<b>${xd} / 20</b>`:'20 ta savol'}</span></li>`;
+ $('go').innerHTML=`${G.some(p=>p.a>0)||last?'Davom etish':'Boshlash'}: Unit ${nx}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>`;$('go').title=tt};
+$('q').oninput=draw;$('list').addEventListener('click',e=>{const s=e.target.closest('summary');if(s){const d=s.parentElement;shut[d.dataset.s]=d.open}});$('only').onclick=()=>{only=!only;$('only').setAttribute('aria-pressed',only);draw()};
+const theme=()=>{try{const t=document.documentElement.dataset.theme,r=$('view').contentDocument.documentElement;if(t)r.dataset.theme=t;else delete r.dataset.theme}catch(e){}};
+new MutationObserver(theme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+/* PDF of the Learning part: through the Claude page when there is one, else a plain browser download */
+let dl=null,can=false,busy=false,tm=0;const say=(t,ms)=>{clearTimeout(tm);$('msg').textContent=t;if(ms)tm=setTimeout(()=>$('msg').textContent='',ms)};
+const tell=()=>{if(can)$('view').contentWindow?.postMessage({mk:'pdfok'},'*')},allow=()=>{can=true;tell()};
+if(window.claude&&claude.use)claude.use('downloads').then(d=>{if(d){dl=d;allow()}},()=>{});
+const pn=n=>n==='m1'?'Mixed_Test_Units_1-10.pdf':`Unit_${n}_Learning_Practice_Test.pdf`;const blobs={},pdf=n=>blobs[n]||(blobs[n]=(async()=>{if(window.MKPDF)return new Blob([Uint8Array.from(atob(MKPDF[n]),c=>c.charCodeAt(0))],{type:'application/pdf'});const r=await fetch('pdf/'+pn(n));if(!r.ok)throw 0;return r.blob()})().catch(e=>{delete blobs[n];throw e}));
+const save=n=>parent.postMessage({mk:'pdf',id:'grammar-'+n},'*');can=true;
+let cur=0;
+/* a fresh frame for each unit, so the Back button returns to this page */
+const show=n=>{if(n===cur&&n)return;const was=cur;cur=n;if(n&&n!=='m1')try{localStorage.setItem('mk-hw-last',n)}catch(e){}let v=$('view');const f=v.cloneNode();f.removeAttribute('src');f.removeAttribute('srcdoc');f.hidden=!n;f.onload=()=>{theme();tell()};
+ if(n){if(window.MKUNITS)f.srcdoc=window.MKUNITS[n];else f.src=n==='m1'?'mixed-1.html':`unit-${n}.html`}
+ v.replaceWith(f);$('top').hidden=!!n;if(n)f.focus();else{draw();if(was){const b=document.querySelector(`main [data-n="${was}"]`);if(b){b.scrollIntoView({block:'center'});b.focus({preventScroll:true})}}}};
+const route=()=>{if(location.hash==='#mixed-1')return show('m1');const m=location.hash.match(/^#unit-(\d{1,3})$/),n=m?+m[1]:0;show(READY.includes(n)?n:0)};
+const go=n=>{show(n);scrollTo(0,0)};
+document.onclick=e=>{const b=e.target.closest('[data-n]');if(b)go(b.dataset.n==='m1'?'m1':+b.dataset.n)};
+addEventListener('message',e=>{if(e.source===$('view').contentWindow&&e.data&&e.data.mk==='home')go(0);else if(e.source===$('view').contentWindow&&e.data&&e.data.mk==='word'){const r=$('view').getBoundingClientRect(),d=e.data;parent.postMessage({mk:'word',w:d.w,s:d.s,x:d.x+r.left,y:d.y+r.top,b:d.b+r.top},'*')}else if(e.source===$('view').contentWindow&&e.data&&e.data.mk==='unit'&&READY.includes(+e.data.n))go(+e.data.n);else if(e.source===$('view').contentWindow&&e.data&&e.data.mk==='pdf'&&cur)save(cur)});
+draw();
+}</script></body></html>
